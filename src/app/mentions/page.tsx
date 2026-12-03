@@ -2,7 +2,10 @@ import type { Metadata } from 'next';
 import PageLegale from '@/components/PageLegale';
 import { CONTACT } from '@/lib/editeur';
 
-export const metadata: Metadata = { title: 'Mentions légales — Créno' };
+export const metadata: Metadata = {
+  title: 'Mentions légales — Créno',
+  alternates: { canonical: '/mentions' },
+};
 
 export default function Mentions() {
   return (

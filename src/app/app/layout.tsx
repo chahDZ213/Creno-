@@ -8,6 +8,9 @@ import { serveur } from '@/lib/supabase/server';
 
 export const dynamic = 'force-dynamic';
 
+/** L'atelier est derrière authentification : rien à indexer. */
+export const metadata = { robots: { index: false, follow: false } };
+
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const { garage } = await monGarage();
 

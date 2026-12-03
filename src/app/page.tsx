@@ -1,8 +1,22 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import PiedLegal from '@/components/PiedLegal';
+import JsonLd from '@/components/JsonLd';
+import { DESCRIPTION, grapheCreno } from '@/lib/entite';
 import { serveur } from '@/lib/supabase/server';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  title: 'Créno — prise de rendez-vous en ligne pour garages indépendants',
+  description: DESCRIPTION,
+  alternates: { canonical: '/' },
+  openGraph: {
+    title: 'Créno — prise de rendez-vous en ligne pour garages indépendants',
+    description: DESCRIPTION,
+    url: '/',
+  },
+};
 
 /**
  * Le second bouton montrait `/garage-ducret`, écrit en dur : le garage du jeu
@@ -34,6 +48,7 @@ export default async function Accueil() {
 
   return (
     <main className="mx-auto max-w-2xl px-5 py-16">
+      <JsonLd data={grapheCreno()} />
       <p className="text-sm font-bold uppercase tracking-wide text-atelier">Créno</p>
       <h1 className="mt-3 text-4xl font-bold leading-tight text-ardoise-950">
         Vos clients demandent un rendez-vous à 3 h du matin.

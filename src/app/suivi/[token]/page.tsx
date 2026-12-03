@@ -6,7 +6,12 @@ import { admin } from '@/lib/supabase/admin';
 import type { Creneau, Statut } from '@/lib/types';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Suivi de ma demande — Créno' };
+// Lien personnel : ni indexé, ni suivi, ni transmis en référent.
+export const metadata = {
+  title: 'Suivi de ma demande — Créno',
+  robots: { index: false, follow: false },
+  referrer: 'no-referrer' as const,
+};
 
 type Suivi = {
   reference: string; statut: Statut; motif_refus: string | null;

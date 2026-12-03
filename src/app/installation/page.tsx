@@ -3,6 +3,7 @@ import { monGarage } from '@/lib/serveur/session';
 import Parcours from './Parcours';
 
 export const dynamic = 'force-dynamic';
+export const metadata = { title: 'Installation — Créno', robots: { index: false, follow: false } };
 
 /**
  * Le parcours d'installation, hors de `/app` : pas de barre d'onglets, pas de

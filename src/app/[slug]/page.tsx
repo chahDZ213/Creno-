@@ -13,6 +13,7 @@ export async function generateMetadata(
   const garage = await garageParSlug(slug);
   return {
     title: garage ? `Rendez-vous — ${garage.nom}` : 'Créno',
+    alternates: garage ? { canonical: `/${slug}` } : undefined,
     description: garage
       ? `Demandez un rendez-vous chez ${garage.nom}, à toute heure.` : undefined,
   };

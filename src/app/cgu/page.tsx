@@ -3,7 +3,10 @@ import Link from 'next/link';
 import PageLegale from '@/components/PageLegale';
 import { CONTACT } from '@/lib/editeur';
 
-export const metadata: Metadata = { title: 'Conditions d’utilisation — Créno' };
+export const metadata: Metadata = {
+  title: 'Conditions d’utilisation — Créno',
+  alternates: { canonical: '/cgu' },
+};
 
 export default function Cgu() {
   return (

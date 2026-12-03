@@ -2,7 +2,10 @@ import type { Metadata } from 'next';
 import PageLegale from '@/components/PageLegale';
 import { CONTACT } from '@/lib/editeur';
 
-export const metadata: Metadata = { title: 'Politique de confidentialité — Créno' };
+export const metadata: Metadata = {
+  title: 'Politique de confidentialité — Créno',
+  alternates: { canonical: '/confidentialite' },
+};
 
 export default function Confidentialite() {
   return (
