@@ -41,7 +41,6 @@ export function grapheCreno() {
         operatingSystem: 'Any (web browser)',
         inLanguage: 'fr',
         audience: { '@type': 'BusinessAudience', audienceType: 'Garages automobiles indépendants' },
-        subjectOf: { '@type': 'WebPage', url: MONTAPPLI.pageApplication },
         creator: { '@id': MONTAPPLI.fondateur },
         author: { '@id': MONTAPPLI.fondateur },
         publisher: { '@id': MONTAPPLI.organisation },
